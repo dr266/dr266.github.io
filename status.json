@@ -1,31 +1,31 @@
 {
    "block_age_seconds" : 7,
-   "block_height" : 34472163,
+   "block_height" : 34477699,
    "catching_up" : false,
    "disk" : {
-      "available_bytes" : 620179922944,
+      "available_bytes" : 618157572096,
       "mount" : "/data",
       "total_bytes" : 1967845040128,
-      "used_bytes" : 1247628500992,
-      "used_percent" : 63
+      "used_bytes" : 1249650851840,
+      "used_percent" : 64
    },
-   "latest_block_time" : "2026-12-24T01:05:09.555460752Z",
+   "latest_block_time" : "2026-12-24T09:45:09.128745536Z",
    "load" : {
-      "fifteen" : 1.18,
-      "five" : 1.65,
-      "one" : 1.57
+      "fifteen" : 0.58,
+      "five" : 0.32,
+      "one" : 0.32
    },
    "memory" : {
-      "available_bytes" : 17338507264,
+      "available_bytes" : 18725072896,
       "swap_total_bytes" : 33592176640,
-      "swap_used_bytes" : 1083117568,
+      "swap_used_bytes" : 1675812864,
       "total_bytes" : 32902246400
    },
    "network" : "cosmoshub-4",
    "node" : "wb-node",
    "peers" : 10,
    "service" : "active",
-   "timestamp" : "2026-12-24T01:05:16Z",
-   "uptime_seconds" : 2528038,
+   "timestamp" : "2026-12-24T09:45:16Z",
+   "uptime_seconds" : 2559238,
    "validator" : "WB"
 }
