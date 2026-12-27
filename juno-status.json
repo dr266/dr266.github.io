@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-26T21:15:21Z",
+  "timestamp": "2026-12-27T04:00:21Z",
   "network": "juno-1",
-  "block_height": "45099167",
+  "block_height": "45108453",
   "catching_up": false,
   "voting_power": "22016",
   "peers": 10,
   "service": "active",
-  "uptime_seconds": 439458,
+  "uptime_seconds": 463758,
   "memory": {
     "total_bytes": 20744814592,
-    "available_bytes": 16535764992
+    "available_bytes": 16524263424
   },
   "disk": {
     "total_bytes": 469189705728,
